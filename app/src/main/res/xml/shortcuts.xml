@@ -8,8 +8,8 @@
         android:shortcutLongLabel="@string/shortcut_open_long"
         android:shortcutDisabledMessage="@string/shortcut_open_disabled">
         <intent
-            android:action="com.densityfold.action.OPEN"
-            android:targetPackage="com.densityfold"
+            android:action="com.densityfold.compatible.action.OPEN"
+            android:targetPackage="com.densityfold.compatible"
             android:targetClass="com.densityfold.OpenActionActivity" />
     </shortcut>
     <shortcut
@@ -20,8 +20,8 @@
         android:shortcutLongLabel="@string/shortcut_closed_long"
         android:shortcutDisabledMessage="@string/shortcut_closed_disabled">
         <intent
-            android:action="com.densityfold.action.CLOSED"
-            android:targetPackage="com.densityfold"
+            android:action="com.densityfold.compatible.action.CLOSED"
+            android:targetPackage="com.densityfold.compatible"
             android:targetClass="com.densityfold.ClosedActionActivity" />
     </shortcut>
 </shortcuts>

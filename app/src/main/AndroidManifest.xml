@@ -42,7 +42,7 @@
             android:finishOnTaskLaunch="true"
             android:label="Внутренний экран">
             <intent-filter>
-                <action android:name="com.densityfold.action.OPEN" />
+                <action android:name="com.densityfold.compatible.action.OPEN" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -59,7 +59,7 @@
             android:finishOnTaskLaunch="true"
             android:label="Внешний экран">
             <intent-filter>
-                <action android:name="com.densityfold.action.CLOSED" />
+                <action android:name="com.densityfold.compatible.action.CLOSED" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>

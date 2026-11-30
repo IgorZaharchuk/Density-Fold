@@ -8,9 +8,9 @@ import android.content.Intent
 import android.os.IBinder
 import android.util.Log
 import androidx.core.app.NotificationCompat
-import com.densityfold.engine.DensityApplyResult
-import com.densityfold.engine.DensityExecutor
-import com.densityfold.engine.DensityProfile
+import com.densityfold.compatible.engine.DensityApplyResult
+import com.densityfold.compatible.engine.DensityExecutor
+import com.densityfold.compatible.engine.DensityProfile
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -214,17 +214,17 @@ class DensityActionService : Service() {
     }
 
     companion object {
-        const val ACTION_OPEN = "com.densityfold.ACTION_OPEN"
-        const val ACTION_CLOSED = "com.densityfold.ACTION_CLOSED"
-        const val ACTION_COMPLETED = "com.densityfold.ACTION_COMPLETED"
+        const val ACTION_OPEN = "com.densityfold.compatible.ACTION_OPEN"
+        const val ACTION_CLOSED = "com.densityfold.compatible.ACTION_CLOSED"
+        const val ACTION_COMPLETED = "com.densityfold.compatible.ACTION_COMPLETED"
 
-        const val EXTRA_MONITOR_REQUEST = "com.densityfold.EXTRA_MONITOR_REQUEST"
-        const val EXTRA_RECOVERY_REQUEST = "com.densityfold.EXTRA_RECOVERY_REQUEST"
-        const val EXTRA_MONITOR_REQUEST_ID = "com.densityfold.EXTRA_MONITOR_REQUEST_ID"
-        const val EXTRA_SUCCESS = "com.densityfold.EXTRA_SUCCESS"
-        const val EXTRA_IS_EXTERNAL = "com.densityfold.EXTRA_IS_EXTERNAL"
-        const val EXTRA_ACTUAL_DPI = "com.densityfold.EXTRA_ACTUAL_DPI"
-        const val EXTRA_ERROR = "com.densityfold.EXTRA_ERROR"
+        const val EXTRA_MONITOR_REQUEST = "com.densityfold.compatible.EXTRA_MONITOR_REQUEST"
+        const val EXTRA_RECOVERY_REQUEST = "com.densityfold.compatible.EXTRA_RECOVERY_REQUEST"
+        const val EXTRA_MONITOR_REQUEST_ID = "com.densityfold.compatible.EXTRA_MONITOR_REQUEST_ID"
+        const val EXTRA_SUCCESS = "com.densityfold.compatible.EXTRA_SUCCESS"
+        const val EXTRA_IS_EXTERNAL = "com.densityfold.compatible.EXTRA_IS_EXTERNAL"
+        const val EXTRA_ACTUAL_DPI = "com.densityfold.compatible.EXTRA_ACTUAL_DPI"
+        const val EXTRA_ERROR = "com.densityfold.compatible.EXTRA_ERROR"
 
         private fun startAction(
             context: Context,

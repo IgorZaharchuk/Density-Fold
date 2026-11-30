@@ -8,7 +8,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.densityfold"
+        applicationId = "com.densityfold.compatible"
         minSdk = 29
         targetSdk = 34
         versionCode = 24
