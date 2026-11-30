@@ -36,7 +36,7 @@ object RootCommandRunner {
     private var operations: RootObject<RootDensityOperations>? = null
 
     private val policy: RootCorePolicy by lazy {
-        RootCorePolicy.denyAll()
+        RootCorePolicy.builder()
             .allowCreateObject()
             .allowInvokeMethod()
             .allowReleaseObject()
