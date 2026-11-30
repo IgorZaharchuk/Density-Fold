@@ -2,10 +2,10 @@
 
 **Основная версия проекта — 0.9.30 (ветка `main`).** Она использует Direct Density: меняет плотность интерфейса через системный WindowManager API без Root и без постоянной зависимости от Shizuku.
 
-**Альтернативная версия — 0.9.22 (ветка `compatible`).** Это универсальная реализация с поддержкой Root и Shizuku. Используйте её, если Direct Density несовместима с вашим устройством или прошивкой.
+**Альтернативная версия — 0.9.23 (ветка `compatible`).** Это универсальная реализация с поддержкой Root и Shizuku. Используйте её, если Direct Density несовместима с вашим устройством или прошивкой.
 
 - [Основная версия — 0.9.30](https://github.com/IgorZaharchuk/Density-Fold)
-- [Совместимая версия — 0.9.22](https://github.com/IgorZaharchuk/Density-Fold/tree/compatible)
+- [Совместимая версия — 0.9.23](https://github.com/IgorZaharchuk/Density-Fold/tree/compatible)
 
 ## О проекте
 
