@@ -1,7 +1,7 @@
 package com.densityfold.backend
 
 import com.densityfold.backend.root.RootBackend
-import com.densityfold.backend.root.RootServiceClient
+import com.densityfold.backend.root.RootCommandRunner
 import com.densityfold.backend.shizuku.ShizukuBackend
 import com.densityfold.backend.shizuku.ShizukuManager
 import com.densityfold.backend.shizuku.ShizukuMonitor
@@ -172,7 +172,7 @@ object DensityBackendManager {
 
     private suspend fun stopRootSafely() {
         try {
-            RootServiceClient.stopDaemonIfConnected()
+            RootCommandRunner.closeSession()
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
