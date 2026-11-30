@@ -35,10 +35,16 @@ class MonitorNotificationHelper(private val context: Context) {
         centerLabel: String,
         centerSubLabel: String? = null
     ): Notification {
-        val views = RemoteViews(
+        val compactViews = RemoteViews(
             context.packageName,
             R.layout.notification_dpi_controls
         )
+        val expandedViews = RemoteViews(
+            context.packageName,
+            R.layout.notification_dpi_controls
+        )
+
+        listOf(compactViews, expandedViews).forEach { views ->
 
         views.setOnClickPendingIntent(
             R.id.notification_root,
@@ -121,6 +127,17 @@ class MonitorNotificationHelper(private val context: Context) {
             }
         }
 
+        }
+
+        expandedViews.setViewVisibility(
+            R.id.notification_open_app,
+            android.view.View.VISIBLE
+        )
+        expandedViews.setOnClickPendingIntent(
+            R.id.notification_open_app,
+            createOpenAppPendingIntent()
+        )
+
         return NotificationCompat.Builder(context, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_notification)
             .setPriority(NotificationCompat.PRIORITY_LOW)
@@ -128,8 +145,8 @@ class MonitorNotificationHelper(private val context: Context) {
             .setOnlyAlertOnce(true)
             .setShowWhen(false)
             .setContentIntent(createOpenAppPendingIntent())
-            .setCustomContentView(views)
-            .setCustomBigContentView(views)
+            .setCustomContentView(compactViews)
+            .setCustomBigContentView(expandedViews)
             .build()
     }
 
