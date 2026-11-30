@@ -8,9 +8,9 @@ import android.content.Intent
 import android.os.IBinder
 import android.util.Log
 import androidx.core.app.NotificationCompat
-import com.densityfold.compatible.engine.DensityApplyResult
-import com.densityfold.compatible.engine.DensityExecutor
-import com.densityfold.compatible.engine.DensityProfile
+import com.densityfold.engine.DensityApplyResult
+import com.densityfold.engine.DensityExecutor
+import com.densityfold.engine.DensityProfile
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
