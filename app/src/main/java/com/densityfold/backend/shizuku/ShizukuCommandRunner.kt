@@ -1,6 +1,7 @@
 package com.densityfold.backend.shizuku
 
 import com.densityfold.engine.IShizukuService
+import com.densityfold.BuildConfig
 
 import android.util.Log
 import android.os.Handler
@@ -277,7 +278,7 @@ object ShizukuCommandRunner {
 
     private val userServiceArgs = UserServiceArgs(
         ComponentName(
-            "com.densityfold",
+            BuildConfig.APPLICATION_ID,
             "com.densityfold.backend.shizuku.ShizukuUserService"
         )
     )
