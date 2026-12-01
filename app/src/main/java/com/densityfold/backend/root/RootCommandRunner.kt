@@ -37,9 +37,9 @@ object RootCommandRunner {
 
     private val policy: RootCorePolicy by lazy {
         RootCorePolicy.builder()
-            .allowCreateObject()
-            .allowInvokeMethod()
-            .allowReleaseObject()
+            .allowCreate()
+            .allowInvoke()
+
             .build()
     }
 
